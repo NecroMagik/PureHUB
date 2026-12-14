@@ -5,10 +5,11 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.media.RingtoneManager
+import android.content.IntentFilter
 import android.os.*
 import android.service.quicksettings.TileService
 import android.util.Log
@@ -45,6 +46,9 @@ class CaffeineService : Service() {
         var currentMinutes = 0
             private set
 
+        val isInfinite: Boolean
+            get() = isRunning && currentMinutes == CaffeinePreferences.INFINITE_MINUTES
+
         private val tickListeners = CopyOnWriteArrayList<() -> Unit>()
 
         fun addTickListener(listener: () -> Unit) {
@@ -78,20 +82,33 @@ class CaffeineService : Service() {
     private var wakeLock: PowerManager.WakeLock? = null
     private val scheduler = Executors.newSingleThreadScheduledExecutor()
     private var tickerTask: ScheduledFuture<*>? = null
-    private var warningTask: ScheduledFuture<*>? = null
-    private var turnOffTask: ScheduledFuture<*>? = null
+    private var expireTask: ScheduledFuture<*>? = null
+    private var notifyOnDestroy = true
 
     private val mainHandler = Handler(Looper.getMainLooper())
+
+    // Как в LineageOS: если пользователь сам погасил экран кнопкой питания — Кофеин выключается
+    private val screenOffReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            if (intent?.action == Intent.ACTION_SCREEN_OFF) {
+                Log.i(TAG, "[Service] Экран погашен вручную — остановка Кофеина")
+                notifyOnDestroy = false
+                stopSelf()
+            }
+        }
+    }
 
     override fun onCreate() {
         super.onCreate()
         createNotificationChannel()
+        registerReceiver(screenOffReceiver, IntentFilter(Intent.ACTION_SCREEN_OFF))
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_STOP -> {
-                Log.i(TAG, "[Service] Остановка службы")
+                Log.i(TAG, "[Service] Ручная остановка службы")
+                notifyOnDestroy = true
                 stopSelf()
             }
             ACTION_START -> {
@@ -104,6 +121,7 @@ class CaffeineService : Service() {
 
     private fun startCaffeine(minutes: Int) {
         cancelScheduledTasks()
+        notifyOnDestroy = true
 
         val powerManager = getSystemService(Context.POWER_SERVICE) as? PowerManager
         if (powerManager == null) {
@@ -124,8 +142,16 @@ class CaffeineService : Service() {
 
         isRunning = true
         currentMinutes = minutes
-        remainingSecondsTotal = minutes * 60
 
+        if (minutes == CaffeinePreferences.INFINITE_MINUTES) {
+            remainingSecondsTotal = -1
+            startForeground(NOTIFICATION_ID, buildNotification("∞"))
+            notifyTick()
+            requestTileUpdate(this)
+            return
+        }
+
+        remainingSecondsTotal = minutes * 60
         startForeground(NOTIFICATION_ID, buildNotification(formatRemainingTime()))
         notifyTick()
         requestTileUpdate(this)
@@ -142,47 +168,14 @@ class CaffeineService : Service() {
             }
         }, 1, 1, TimeUnit.SECONDS)
 
-        val warningDelaySec = (minutes * 60L - 15L).coerceAtLeast(0L)
-        warningTask = scheduler.schedule({
-            triggerPreShutdownWarning()
-        }, warningDelaySec, TimeUnit.SECONDS)
-
-        turnOffTask = scheduler.schedule({
-            performScreenTurnOff()
-        }, minutes * 60L, TimeUnit.SECONDS)
-    }
-
-    private fun triggerPreShutdownWarning() {
-        mainHandler.post {
-            try {
-                val notificationUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
-                RingtoneManager.getRingtone(applicationContext, notificationUri)?.play()
-            } catch (_: Throwable) {}
-
-            try {
-                val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                    val manager = getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as VibratorManager
-                    manager.defaultVibrator
-                } else {
-                    @Suppress("DEPRECATION")
-                    getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
-                }
-                vibrator.vibrate(VibrationEffect.createOneShot(400, VibrationEffect.DEFAULT_AMPLITUDE))
-            } catch (_: Throwable) {}
-
-            Toast.makeText(applicationContext, "Экран отключится через 15 секунд", Toast.LENGTH_LONG).show()
-        }
-    }
-
-    private fun performScreenTurnOff() {
-        mainHandler.post {
-            releaseWakeLockInternal()
-            val (code, _) = SoundController.execShizukuCommand("input keyevent 26")
-            if (code != 0) {
-                SoundController.execShizukuCommand("cmd statusbar collapse; input keyevent 26")
+        // По истечении X минут просто отпускаем WakeLock — дальше работает дефолтный тайм-аут системы
+        expireTask = scheduler.schedule({
+            mainHandler.post {
+                Log.i(TAG, "[Service] Время Кофеина истекло, возврат к системному тайм-ауту")
+                notifyOnDestroy = true
+                stopSelf()
             }
-            stopSelf()
-        }
+        }, minutes * 60L, TimeUnit.SECONDS)
     }
 
     private fun releaseWakeLockInternal() {
@@ -196,14 +189,13 @@ class CaffeineService : Service() {
 
     private fun cancelScheduledTasks() {
         tickerTask?.cancel(false)
-        warningTask?.cancel(false)
-        turnOffTask?.cancel(false)
+        expireTask?.cancel(false)
         tickerTask = null
-        warningTask = null
-        turnOffTask = null
+        expireTask = null
     }
 
     private fun formatRemainingTime(): String {
+        if (currentMinutes == CaffeinePreferences.INFINITE_MINUTES) return "∞"
         return if (remainingSecondsTotal < 60) {
             "${remainingSecondsTotal}с"
         } else {
@@ -243,9 +235,16 @@ class CaffeineService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
 
+        val defaultTimeout = CaffeinePreferences.formatSystemTimeout(this)
+        val contentText = if (currentMinutes == CaffeinePreferences.INFINITE_MINUTES) {
+            "Экран удерживается постоянно (до блокировки)"
+        } else {
+            "После отключения экран погаснет через $defaultTimeout"
+        }
+
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle("Кофеин активен: $timeRemaining")
-            .setContentText("Экран удерживается включенным")
+            .setContentText(contentText)
             .setSmallIcon(R.drawable.ic_notification_coffee)
             .setColor(0xFF00E676.toInt())
             .setContentIntent(openAppPendingIntent)
@@ -262,6 +261,11 @@ class CaffeineService : Service() {
     }
 
     override fun onDestroy() {
+        try {
+            unregisterReceiver(screenOffReceiver)
+        } catch (_: Throwable) {}
+
+        val wasRunning = isRunning
         cancelScheduledTasks()
         releaseWakeLockInternal()
         isRunning = false
@@ -269,6 +273,18 @@ class CaffeineService : Service() {
         currentMinutes = 0
         notifyTick()
         requestTileUpdate(this)
+
+        if (wasRunning && notifyOnDestroy) {
+            val defaultTimeout = CaffeinePreferences.formatSystemTimeout(applicationContext)
+            mainHandler.post {
+                Toast.makeText(
+                    applicationContext,
+                    "Кофеин выключен. Экран погаснет через $defaultTimeout",
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+        }
+
         scheduler.shutdownNow()
         super.onDestroy()
     }

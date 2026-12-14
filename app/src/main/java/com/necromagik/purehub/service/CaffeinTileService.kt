@@ -137,8 +137,9 @@ class CaffeineTileService : TileService() {
     private fun renderOptimisticActive(minutes: Int) {
         val tile = qsTile ?: return
         try {
+            val labelText = if (minutes == CaffeinePreferences.INFINITE_MINUTES) "∞" else "${minutes}м"
             tile.state = Tile.STATE_ACTIVE
-            tile.label = "Кофеин: ${minutes}м"
+            tile.label = "Кофеин: $labelText"
             tile.subtitle = "Повтор: смена (<10с)"
             tile.icon = Icon.createWithResource(this, steamFrames[0])
             tile.updateTile()
@@ -160,12 +161,20 @@ class CaffeineTileService : TileService() {
         val tile = qsTile ?: return
         try {
             if (CaffeineService.isRunning) {
-                val remSec = CaffeineService.remainingSecondsTotal
-                val timeText = if (remSec < 60) "${remSec}с" else "${(remSec + 59) / 60}м"
+                val timeText = if (CaffeineService.isInfinite) {
+                    "∞"
+                } else {
+                    val remSec = CaffeineService.remainingSecondsTotal
+                    if (remSec < 60) "${remSec}с" else "${(remSec + 59) / 60}м"
+                }
 
                 tile.state = Tile.STATE_ACTIVE
                 tile.label = "Кофеин: $timeText"
-                tile.subtitle = if (remSec < 60) "Осталось $timeText" else "Клик: выключить"
+                tile.subtitle = when {
+                    CaffeineService.isInfinite -> "Постоянно • клик: выкл"
+                    CaffeineService.remainingSecondsTotal < 60 -> "Осталось $timeText"
+                    else -> "Клик: выключить"
+                }
                 tile.icon = Icon.createWithResource(this, steamFrames[animFrameIndex])
             } else {
                 tile.state = Tile.STATE_INACTIVE

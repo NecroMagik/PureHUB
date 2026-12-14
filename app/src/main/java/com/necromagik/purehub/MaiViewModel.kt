@@ -2,7 +2,6 @@ package com.necromagik.purehub
 
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager
 import android.os.Build
 import android.util.Log
 import androidx.lifecycle.ViewModel
@@ -15,7 +14,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import rikka.shizuku.Shizuku
+import com.necromagik.purehub.core.privilege.PrivilegeManager
+import kotlinx.coroutines.flow.collect
+import com.necromagik.purehub.core.shell.PureShell
+import com.necromagik.purehub.core.PureResult
 
 private const val TAG = "PureHUB-Diag"
 
@@ -30,33 +32,18 @@ class MainViewModel : ViewModel() {
     private val _uiState = MutableStateFlow(PureHubUiState())
     val uiState: StateFlow<PureHubUiState> = _uiState.asStateFlow()
 
-    private val permissionListener = Shizuku.OnRequestPermissionResultListener { requestCode, grantResult ->
-        val granted = grantResult == PackageManager.PERMISSION_GRANTED
-        Log.i(TAG, "[UI] Shizuku permission result (code=$requestCode): granted=$granted")
-        _uiState.update { it.copy(hasShizukuPermission = granted) }
-    }
-
-    private val binderReceivedListener = Shizuku.OnBinderReceivedListener {
-        Log.i(TAG, "[UI] Shizuku Binder Received")
-        checkShizukuStatus()
-        ProcessManager.logRunningProcessesSnapshot("Shizuku Ready")
-    }
-
-    private val binderDeadListener = Shizuku.OnBinderDeadListener {
-        Log.w(TAG, "[UI] Shizuku Binder Dead")
-        _uiState.update {
-            it.copy(
-                isShizukuRunning = false,
-                hasShizukuPermission = false,
-                isServiceRunning = false
-            )
-        }
-    }
-
     init {
-        Shizuku.addBinderReceivedListenerSticky(binderReceivedListener)
-        Shizuku.addBinderDeadListener(binderDeadListener)
-        Shizuku.addRequestPermissionResultListener(permissionListener)
+        viewModelScope.launch {
+            PrivilegeManager.state.collect { snapshot ->
+                _uiState.update {
+                    it.copy(
+                        isShizukuRunning = snapshot.binderAlive,
+                        hasShizukuPermission = snapshot.ready,
+                        isServiceRunning = if (snapshot.ready) it.isServiceRunning else false
+                    )
+                }
+            }
+        }
 
         PureHubForegroundService.onServiceStateChanged = { running ->
             _uiState.update { it.copy(isServiceRunning = running) }
@@ -65,19 +52,24 @@ class MainViewModel : ViewModel() {
         checkShizukuStatus()
     }
 
-    fun checkShizukuStatus() {
-        val isRunning = Shizuku.pingBinder()
-        val hasPermission = if (isRunning) {
-            Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
-        } else {
-            false
-        }
-        Log.d(TAG, "[UI] checkShizukuStatus: running=$isRunning, hasPermission=$hasPermission")
-        _uiState.update {
-            it.copy(
-                isShizukuRunning = isRunning,
-                hasShizukuPermission = hasPermission
-            )
+    fun checkShizukuStatus() = PrivilegeManager.refresh()
+
+    fun logProcessSnapshot(stage: String) {
+        viewModelScope.launch(Dispatchers.IO) {
+            when (val result = PureShell.processSnapshot()) {
+                is PureResult.Success -> {
+                    val output = result.value
+                    Log.i(TAG, "[Snapshot] $stage: exit=${output.exitCode}, truncated=${output.stdoutTruncated}")
+                    if (output.exitCode == 0) {
+                        output.stdout.lineSequence().filter { line ->
+                            line.trim().split(Regex("\\s+")).lastOrNull()?.let { name ->
+                                name == "com.necromagik.purehub" || name == "com.necromagik.purehub:service"
+                            } == true
+                        }.forEach { Log.d(TAG, it) }
+                    }
+                }
+                is PureResult.Failure -> Log.w(TAG, "[Snapshot] $stage: ${result.error.code}")
+            }
         }
     }
 
@@ -121,12 +113,7 @@ class MainViewModel : ViewModel() {
         }
     }
 
-    fun requestShizukuPermission() {
-        if (Shizuku.pingBinder()) {
-            Log.d(TAG, "[UI] Requesting Shizuku permission")
-            Shizuku.requestPermission(1001)
-        }
-    }
+    fun requestShizukuPermission() = PrivilegeManager.requestPermission()
 
     fun toggleService(context: Context) {
         val nextState = !_uiState.value.isServiceRunning
@@ -161,8 +148,5 @@ class MainViewModel : ViewModel() {
     override fun onCleared() {
         super.onCleared()
         PureHubForegroundService.onServiceStateChanged = null
-        Shizuku.removeBinderReceivedListener(binderReceivedListener)
-        Shizuku.removeBinderDeadListener(binderDeadListener)
-        Shizuku.removeRequestPermissionResultListener(permissionListener)
     }
 }

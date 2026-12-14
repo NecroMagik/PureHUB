@@ -103,7 +103,7 @@ class MainActivity : ComponentActivity() {
         super.onResume()
         viewModel.checkShizukuStatus()
         viewModel.syncServiceStateWithReality(this)
-        ProcessManager.logRunningProcessesSnapshot("MainActivity onResume")
+        viewModel.logProcessSnapshot("MainActivity onResume")
     }
 }
 
@@ -674,11 +674,14 @@ fun MainScreenContent(
             }
         }
 
-        // 3. Кофеин с динамическим таймером и кнопкой включения
+        // 3. Кофеин с динамическим таймером, режимом бесконечности и системным тайм-аутом
         item {
             var caffeineSteps by remember { mutableStateOf(CaffeinePreferences.getTimerSteps(appContext)) }
             var showStepDialog by remember { mutableStateOf(false) }
             var newMinutesInput by remember { mutableStateOf("") }
+            val systemTimeoutLabel = remember(isCaffeineRunning) {
+                CaffeinePreferences.formatSystemTimeout(appContext)
+            }
 
             if (showStepDialog) {
                 AlertDialog(
@@ -701,9 +704,8 @@ fun MainScreenContent(
                             onClick = {
                                 val mins = newMinutesInput.toIntOrNull()
                                 if (mins != null && mins > 0 && !caffeineSteps.contains(mins)) {
-                                    val updated = (caffeineSteps + mins).sorted()
-                                    caffeineSteps = updated
-                                    CaffeinePreferences.saveTimerSteps(appContext, updated)
+                                    CaffeinePreferences.saveTimerSteps(appContext, caffeineSteps + mins)
+                                    caffeineSteps = CaffeinePreferences.getTimerSteps(appContext)
                                 }
                                 newMinutesInput = ""
                                 showStepDialog = false
@@ -727,7 +729,7 @@ fun MainScreenContent(
                     .fillMaxWidth()
                     .pure3DEffect(
                         shape = cardShape,
-                        accentColor = dynamicAccent,
+                        accentColor = themeConfig.accentColor,
                         depthDp = themeConfig.depthIntensityDp,
                         is3dEnabled = themeConfig.is3dEnabled,
                         isGlowEnabled = themeConfig.isGlowEnabled,
@@ -744,7 +746,7 @@ fun MainScreenContent(
                             modifier = Modifier
                                 .size(42.dp)
                                 .clip(RoundedCornerShape(12.dp))
-                                .background(dynamicAccent.copy(alpha = 0.15f)),
+                                .background(themeConfig.accentColor.copy(alpha = 0.15f)),
                             contentAlignment = Alignment.Center
                         ) {
                             Canvas(modifier = Modifier.size(22.dp)) {
@@ -766,7 +768,7 @@ fun MainScreenContent(
                                 }
                                 drawPath(
                                     path = cupPath,
-                                    color = dynamicAccent,
+                                    color = themeConfig.accentColor,
                                     style = Stroke(width = strokeWidth)
                                 )
 
@@ -783,19 +785,19 @@ fun MainScreenContent(
                                 }
                                 drawPath(
                                     path = handlePath,
-                                    color = dynamicAccent,
+                                    color = themeConfig.accentColor,
                                     style = Stroke(width = strokeWidth, cap = StrokeCap.Round)
                                 )
 
                                 drawLine(
-                                    color = dynamicAccent,
+                                    color = themeConfig.accentColor,
                                     start = Offset(size.width * 0.38f, size.height * 0.25f),
                                     end = Offset(size.width * 0.38f, size.height * 0.12f),
                                     strokeWidth = strokeWidth,
                                     cap = StrokeCap.Round
                                 )
                                 drawLine(
-                                    color = dynamicAccent,
+                                    color = themeConfig.accentColor,
                                     start = Offset(size.width * 0.62f, size.height * 0.25f),
                                     end = Offset(size.width * 0.62f, size.height * 0.12f),
                                     strokeWidth = strokeWidth,
@@ -819,16 +821,16 @@ fun MainScreenContent(
                                 )
                                 Surface(
                                     shape = RoundedCornerShape(6.dp),
-                                    color = dynamicAccent.copy(alpha = 0.15f)
+                                    color = themeConfig.accentColor.copy(alpha = 0.15f)
                                 ) {
-                                    val timeLabel = if (isCaffeineRunning) {
-                                        if (caffeineSecondsLeft < 60) "${caffeineSecondsLeft}с" else "${(caffeineSecondsLeft + 59) / 60}м"
-                                    } else {
-                                        "Панель управления"
+                                    val timeLabel = when {
+                                        CaffeineService.isInfinite -> "∞"
+                                        isCaffeineRunning -> if (caffeineSecondsLeft < 60) "${caffeineSecondsLeft}с" else "${(caffeineSecondsLeft + 59) / 60}м"
+                                        else -> "Система: $systemTimeoutLabel"
                                     }
                                     Text(
                                         text = timeLabel,
-                                        color = dynamicAccent,
+                                        color = themeConfig.accentColor,
                                         fontSize = 10.sp,
                                         fontWeight = FontWeight.Bold,
                                         modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
@@ -837,25 +839,22 @@ fun MainScreenContent(
                             }
                             Spacer(modifier = Modifier.height(2.dp))
                             Text(
-                                text = if (!isShizukuReady) {
-                                    "Требуется запущенный Shizuku для удержания экрана"
-                                } else if (isCaffeineRunning) {
-                                    "Экран удерживается активным. Осталось $caffeineSecondsLeft сек"
-                                } else {
-                                    "Добавьте плитку в шторку. Клик до 10с переключает время, после 10с — отключает."
+                                text = when {
+                                    CaffeineService.isInfinite -> "Экран удерживается постоянно (до ручной блокировки)"
+                                    isCaffeineRunning -> "Осталось $caffeineSecondsLeft сек, затем +$systemTimeoutLabel по системе"
+                                    else -> "Прибавляет время к системному ($systemTimeoutLabel). Клик в шторке <10с меняет шаг."
                                 },
                                 style = MaterialTheme.typography.bodyMedium,
                                 fontSize = 12.sp,
-                                color = if (isShizukuReady) Color.Gray else errorColor,
+                                color = Color.Gray,
                                 lineHeight = 16.sp
                             )
                         }
 
                         PureSwitch(
-                            checked = isCaffeineRunning && isShizukuReady,
-                            enabled = isShizukuReady,
+                            checked = isCaffeineRunning,
+                            enabled = true,
                             iconType = SwitchIconType.NONE,
-                            trackColorOverride = if (!isShizukuReady) errorColor.copy(alpha = 0.35f) else null,
                             onCheckedChange = { enable ->
                                 if (enable) {
                                     val firstStep = caffeineSteps.firstOrNull() ?: 3
@@ -875,41 +874,47 @@ fun MainScreenContent(
                                     appContext.startService(intent)
                                 }
                                 CaffeineService.requestTileUpdate(appContext)
-                            },
-                            onDisabledClick = {
-                                coroutineScope.launch {
-                                    snackbarHostState.currentSnackbarData?.dismiss()
-                                    snackbarHostState.showSnackbar("Шизуку выключен или нет прав доступа")
-                                }
                             }
                         )
                     }
 
-                    Row(
+                    androidx.compose.foundation.lazy.LazyRow(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        caffeineSteps.forEach { step ->
+                        items(caffeineSteps.size) { index ->
+                            val step = caffeineSteps[index]
+                            val isInf = step == CaffeinePreferences.INFINITE_MINUTES
+                            val numericStepsCount = caffeineSteps.count { it > 0 }
+
                             InputChip(
-                                selected = false,
+                                selected = isCaffeineRunning && CaffeineService.currentMinutes == step,
                                 onClick = {
-                                    if (caffeineSteps.size > 1) {
+                                    if (!isInf && numericStepsCount > 1) {
                                         val updated = caffeineSteps.filter { it != step }
-                                        caffeineSteps = updated
                                         CaffeinePreferences.saveTimerSteps(appContext, updated)
+                                        caffeineSteps = CaffeinePreferences.getTimerSteps(appContext)
                                     }
                                 },
-                                label = { Text("${step}м ✕", fontSize = 11.sp) },
+                                label = {
+                                    Text(
+                                        text = if (isInf) "∞" else "${step}м ✕",
+                                        fontSize = 11.sp,
+                                        fontWeight = if (isInf) FontWeight.Bold else FontWeight.Normal
+                                    )
+                                },
                                 shape = RoundedCornerShape(8.dp)
                             )
                         }
 
-                        AssistChip(
-                            onClick = { showStepDialog = true },
-                            label = { Text("+ Время", fontSize = 11.sp, color = dynamicAccent) },
-                            shape = RoundedCornerShape(8.dp)
-                        )
+                        item {
+                            AssistChip(
+                                onClick = { showStepDialog = true },
+                                label = { Text("+", fontSize = 11.sp, color = themeConfig.accentColor) },
+                                shape = RoundedCornerShape(8.dp)
+                            )
+                        }
                     }
                 }
             }
@@ -999,21 +1004,31 @@ fun MainScreenContent(
             }
         }
 
-        // 5. Плашка "Смена звука системы" (оранжевый акцент)
+        // 5. Плашка "Звуковые эффекты системы"
         item {
+            val customCount = remember(discoveredSounds) { discoveredSounds.count { it.isCustom } }
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
                     .pure3DEffect(
                         shape = cardShape,
-                        accentColor = warningColor,
+                        accentColor = dynamicAccent,
                         depthDp = themeConfig.depthIntensityDp,
                         is3dEnabled = themeConfig.is3dEnabled,
                         isGlowEnabled = themeConfig.isGlowEnabled,
                         surfaceColor = MaterialTheme.colorScheme.surface
                     )
                     .clip(cardShape)
-                    .clickable { isSoundSectionExpanded = !isSoundSectionExpanded }
+                    .clickable {
+                        if (isShizukuReady) {
+                            isSoundSectionExpanded = !isSoundSectionExpanded
+                        } else {
+                            coroutineScope.launch {
+                                snackbarHostState.currentSnackbarData?.dismiss()
+                                snackbarHostState.showSnackbar("Шизуку выключен или нет прав доступа")
+                            }
+                        }
+                    }
                     .padding(18.dp)
             ) {
                 Row(
@@ -1027,30 +1042,36 @@ fun MainScreenContent(
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
                             Text(
-                                text = "Смена звука системы",
+                                text = "Звуковые эффекты системы",
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.Bold,
                                 color = MaterialTheme.colorScheme.onSurface
                             )
-                            Surface(
-                                shape = RoundedCornerShape(6.dp),
-                                color = warningColor.copy(alpha = 0.2f)
-                            ) {
-                                Text(
-                                    text = "в разработке",
-                                    color = warningColor,
-                                    fontSize = 10.sp,
-                                    fontWeight = FontWeight.Bold,
-                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                                )
+                            if (customCount > 0) {
+                                Surface(
+                                    shape = RoundedCornerShape(6.dp),
+                                    color = dynamicAccent.copy(alpha = 0.2f)
+                                ) {
+                                    Text(
+                                        text = "Заменено: $customCount",
+                                        color = dynamicAccent,
+                                        fontSize = 10.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                    )
+                                }
                             }
                         }
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(
-                            text = if (isSoundSectionExpanded) "Нажмите, чтобы свернуть список" else "Прямая замена через Settings (${discoveredSounds.size})",
+                            text = when {
+                                !isShizukuReady -> "Требуется запущенный Shizuku"
+                                isSoundSectionExpanded -> "Нажмите, чтобы свернуть • для lock/unlock нужен перезапуск UI"
+                                else -> "Доступно эффектов: ${discoveredSounds.size} • Нажмите для настройки"
+                            },
                             style = MaterialTheme.typography.bodySmall,
                             fontSize = 12.sp,
-                            color = Color.Gray
+                            color = if (isShizukuReady) Color.Gray else errorColor
                         )
                     }
 
@@ -1069,7 +1090,7 @@ fun MainScreenContent(
                             }
                             drawPath(
                                 path = path,
-                                color = warningColor,
+                                color = dynamicAccent,
                                 style = Stroke(width = stroke, cap = StrokeCap.Round)
                             )
                         }
@@ -1078,18 +1099,18 @@ fun MainScreenContent(
             }
         }
 
-        // 6. Раскрывающийся список звуков
+        // 6. Раскрывающийся список звуков с предпрослушиванием (▶), заменой и сбросом
         item {
             AnimatedVisibility(
-                visible = isSoundSectionExpanded,
+                visible = isSoundSectionExpanded && isShizukuReady,
                 enter = expandVertically() + fadeIn(),
                 exit = shrinkVertically() + fadeOut()
             ) {
-                Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(top = 4.dp, bottom = 4.dp),
+                            .padding(top = 2.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -1099,13 +1120,29 @@ fun MainScreenContent(
                             fontWeight = FontWeight.SemiBold,
                             color = Color.Gray
                         )
-                        TextButton(
-                            onClick = {
-                                SoundController.restartSystemUIWithResult()
-                            },
-                            modifier = Modifier.bounceClick()
-                        ) {
-                            Text("Перезапуск UI", color = warningColor, fontSize = 12.sp)
+                        Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                            if (discoveredSounds.any { it.isCustom }) {
+                                TextButton(
+                                    onClick = {
+                                        if (SoundController.resetAllCustomSounds(appContext, discoveredSounds)) {
+                                            coroutineScope.launch {
+                                                snackbarHostState.showSnackbar("Все звуки сброшены к заводским")
+                                            }
+                                        }
+                                    },
+                                    modifier = Modifier.bounceClick()
+                                ) {
+                                    Text("Сбросить всё", color = errorColor, fontSize = 12.sp)
+                                }
+                            }
+                            TextButton(
+                                onClick = {
+                                    SoundController.restartSystemUIWithResult()
+                                },
+                                modifier = Modifier.bounceClick()
+                            ) {
+                                Text("Перезапуск UI", color = dynamicAccent, fontSize = 12.sp)
+                            }
                         }
                     }
 
@@ -1114,10 +1151,10 @@ fun MainScreenContent(
                         if (soundsInCategory.isNotEmpty()) {
                             Text(
                                 text = category.title.uppercase(),
-                                color = warningColor,
+                                color = dynamicAccent,
                                 fontSize = 11.sp,
                                 fontWeight = FontWeight.Bold,
-                                modifier = Modifier.padding(start = 4.dp, top = 4.dp, bottom = 2.dp)
+                                modifier = Modifier.padding(start = 4.dp, top = 2.dp)
                             )
 
                             Box(
@@ -1125,13 +1162,13 @@ fun MainScreenContent(
                                     .fillMaxWidth()
                                     .pure3DEffect(
                                         shape = cardShape,
-                                        accentColor = warningColor,
+                                        accentColor = dynamicAccent,
                                         depthDp = themeConfig.depthIntensityDp,
                                         is3dEnabled = themeConfig.is3dEnabled,
                                         isGlowEnabled = themeConfig.isGlowEnabled,
                                         surfaceColor = MaterialTheme.colorScheme.surface
                                     )
-                                    .padding(16.dp)
+                                    .padding(14.dp)
                             ) {
                                 Column {
                                     soundsInCategory.forEachIndexed { index, sound ->
@@ -1144,6 +1181,24 @@ fun MainScreenContent(
                                             verticalAlignment = Alignment.CenterVertically,
                                             horizontalArrangement = Arrangement.SpaceBetween
                                         ) {
+                                            // Кнопка предпрослушивания (▶)
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(32.dp)
+                                                    .clip(CircleShape)
+                                                    .background(dynamicAccent.copy(alpha = 0.14f))
+                                                    .clickable { SoundController.playSoundPreview(sound.currentPath) },
+                                                contentAlignment = Alignment.Center
+                                            ) {
+                                                Text(
+                                                    text = "▶",
+                                                    color = dynamicAccent,
+                                                    fontSize = 11.sp
+                                                )
+                                            }
+
+                                            Spacer(modifier = Modifier.width(12.dp))
+
                                             Column(modifier = Modifier.weight(1f)) {
                                                 Text(
                                                     text = sound.localizedTitle,
@@ -1152,9 +1207,9 @@ fun MainScreenContent(
                                                     color = MaterialTheme.colorScheme.onSurface
                                                 )
                                                 Text(
-                                                    text = sound.fileName + if (sound.isCustom) " • Заменен" else " • По умолчанию",
+                                                    text = sound.fileName + if (sound.isCustom) " • Кастомный" else " • Штатный",
                                                     style = MaterialTheme.typography.bodySmall,
-                                                    color = if (sound.isCustom) warningColor else Color.Gray,
+                                                    color = if (sound.isCustom) dynamicAccent else Color.Gray,
                                                     fontSize = 11.sp
                                                 )
                                             }
@@ -1164,14 +1219,14 @@ fun MainScreenContent(
                                                     onClick = { onResetSound(sound) },
                                                     modifier = Modifier.bounceClick()
                                                 ) {
-                                                    Text("Сброс", color = Color(0xFFFF5252), fontSize = 11.sp)
+                                                    Text("Сброс", color = errorColor, fontSize = 11.sp)
                                                 }
                                             } else {
                                                 Text(
                                                     text = "Заменить",
                                                     fontSize = 12.sp,
                                                     fontWeight = FontWeight.Medium,
-                                                    color = warningColor
+                                                    color = dynamicAccent
                                                 )
                                             }
                                         }

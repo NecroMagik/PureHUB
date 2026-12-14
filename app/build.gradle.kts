@@ -1,18 +1,23 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    id("com.google.devtools.ksp") version "2.3.6"
 }
 
 android {
-        namespace = "com.necromagik.purehub"
-        compileSdk = 37
+    namespace = "com.necromagik.purehub"
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
         defaultConfig {
             applicationId = "com.necromagik.purehub"
             minSdk = 29
-            targetSdk = 35
-            versionCode = 117
-            versionName = "1.17"
+            targetSdk = 37
+            versionCode = 120
+            versionName = "1.20"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -41,7 +46,7 @@ android {
 
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
-    implementation("androidx.compose.material:material-icons-extended")
+    implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.appcompat.resources)
     implementation(libs.androidx.compose.foundation)

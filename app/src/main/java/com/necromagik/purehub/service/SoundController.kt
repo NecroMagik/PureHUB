@@ -2,8 +2,11 @@ package com.necromagik.purehub.service
 
 import android.content.Context
 import android.content.pm.PackageManager
+import android.media.AudioAttributes
+import android.media.MediaPlayer
 import android.net.Uri
 import android.os.Environment
+import android.provider.OpenableColumns
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -15,7 +18,10 @@ import java.io.InputStreamReader
 
 private const val TAG_LOG = "PureHUB-SoundEngine"
 
-enum class TableType { GLOBAL, SYSTEM }
+enum class TableType(val cmdName: String) {
+    GLOBAL("global"),
+    SYSTEM("system")
+}
 
 enum class SoundCategory(val title: String) {
     SYSTEM("Блокировка и безопасность"),
@@ -40,6 +46,10 @@ data class DiscoveredSound(
 object SoundController {
 
     const val TUNER_PACKAGE = "com.zacharee1.systemuituner"
+    private const val PREFS_BACKUP = "purehub_sound_backups"
+    private const val SENTINEL_ABSENT = "__PUREHUB_KEY_WAS_ABSENT__"
+
+    private var previewPlayer: MediaPlayer? = null
 
     data class SoundMapping(
         val key: String,
@@ -89,7 +99,7 @@ object SoundController {
 
     fun checkShizukuReady(): Boolean {
         return try {
-            !Shizuku.isPreV11() && Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
+            Shizuku.pingBinder() && !Shizuku.isPreV11() && Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED
         } catch (e: Exception) {
             Log.e(TAG_LOG, "[Auth] Ошибка проверки Shizuku: ${e.message}")
             false
@@ -144,8 +154,8 @@ object SoundController {
         val (code, out) = execShizukuCommand("settings list $tableName")
         if (code != 0 || out.isBlank()) return emptyMap()
 
-        val map = mutableMapOf<String, String>()
-        out.lines().forEach { line ->
+        val map = LinkedHashMap<String, String>()
+        out.lineSequence().forEach { line ->
             val idx = line.indexOf('=')
             if (idx > 0) {
                 val k = line.substring(0, idx).trim()
@@ -156,16 +166,20 @@ object SoundController {
         return map
     }
 
+    fun getSetting(table: TableType, key: String): String? {
+        val (code, out) = execShizukuCommand("settings get ${table.cmdName} $key")
+        if (code != 0 || out.isBlank() || out == "null") return null
+        return out
+    }
+
     fun putSetting(table: TableType, key: String, value: String): Boolean {
-        val tableName = if (table == TableType.GLOBAL) "global" else "system"
-        Log.i(TAG_LOG, "[Settings.$tableName] Запись ключа '$key' -> '$value'")
-        val (code, _) = execShizukuCommand("settings put $tableName $key '$value'")
+        Log.i(TAG_LOG, "[Settings.${table.cmdName}] Запись ключа '$key' -> '$value'")
+        val (code, _) = execShizukuCommand("settings put ${table.cmdName} $key '$value'")
         return code == 0
     }
 
     fun deleteSetting(table: TableType, key: String): Boolean {
-        val tableName = if (table == TableType.GLOBAL) "global" else "system"
-        val (code, _) = execShizukuCommand("settings delete $tableName $key")
+        val (code, _) = execShizukuCommand("settings delete ${table.cmdName} $key")
         return code == 0
     }
 
@@ -180,13 +194,23 @@ object SoundController {
         return File(musicDir, "PureHUB")
     }
 
+    private fun getBackupPrefs(context: Context) =
+        context.getSharedPreferences(PREFS_BACKUP, Context.MODE_PRIVATE)
+
+    private fun backupKey(table: TableType, key: String) = "${table.cmdName}:$key"
+
     /**
-     * Сканирование доступных системных звуков
+     * Сканирование доступных системных звуков с сохранением полных путей для предпрослушивания и бэкапа
      */
     suspend fun scanAndLogSystemSoundsAsync(context: Context): List<DiscoveredSound> = withContext(Dispatchers.IO) {
+        if (!checkShizukuReady()) return@withContext emptyList()
+
         val globalSettings = loadSettingsTable("global")
         val systemSettings = loadSettingsTable("system")
-        val foundFiles = mutableSetOf<String>()
+        val backupPrefs = getBackupPrefs(context)
+
+        // fileName -> полный путь к заводскому файлу в системе
+        val foundStockPaths = LinkedHashMap<String, String>()
 
         val pathsToScan = listOf(
             "/product/media/audio/ui",
@@ -198,36 +222,61 @@ object SoundController {
         for (dir in pathsToScan) {
             val (code, out) = execShizukuCommand("ls $dir")
             if (code == 0 && out.isNotBlank()) {
-                val lines = out.lines().map { it.trim() }.filter {
+                out.lines().map { it.trim() }.filter {
                     it.endsWith(".ogg", ignoreCase = true) || it.endsWith(".wav", ignoreCase = true)
+                }.forEach { fileName ->
+                    foundStockPaths.putIfAbsent(fileName, "$dir/$fileName")
                 }
-                foundFiles.addAll(lines)
             }
         }
 
-        if (foundFiles.isEmpty()) {
-            foundFiles.addAll(KNOWN_SYSTEM_KEYS.keys)
+        if (foundStockPaths.isEmpty()) {
+            KNOWN_SYSTEM_KEYS.keys.forEach { fileName ->
+                foundStockPaths[fileName] = "/system/media/audio/ui/$fileName"
+            }
         }
 
         val soundsDir = getPublicSoundsDir()
+        val soundsDirPath = soundsDir.absolutePath
 
-        foundFiles.sorted().map { fileName ->
+        foundStockPaths.keys.sorted().map { fileName ->
             val mapping = KNOWN_SYSTEM_KEYS[fileName]
             val settingsKey = mapping?.key ?: fileName.substringBeforeLast('.').lowercase()
             val category = mapping?.category ?: detectCategory(fileName)
             val tableType = mapping?.table ?: TableType.GLOBAL
 
-            val customFile = File(soundsDir, "ui_sound_${settingsKey}.ogg")
-            val currentTableValue = if (tableType == TableType.GLOBAL) globalSettings[settingsKey] else systemSettings[settingsKey]
-            val isCustom = (customFile.exists() && customFile.length() > 0) ||
-                    (currentTableValue != null && (currentTableValue.startsWith("/storage/") || currentTableValue.startsWith("/data/")))
-            val currentPath = if (customFile.exists()) customFile.absolutePath else currentTableValue
+            val currentTableValue = if (tableType == TableType.GLOBAL) {
+                globalSettings[settingsKey]
+            } else {
+                systemSettings[settingsKey]
+            }?.takeIf { it.isNotBlank() && it != "null" }
+
+            // Ищем кастомный файл с любым поддерживаемым расширением
+            val existingCustomFile = soundsDir.listFiles()?.firstOrNull {
+                it.nameWithoutExtension == "ui_sound_$settingsKey" && it.length() > 0
+            }
+
+            val isCustom = (existingCustomFile != null && currentTableValue == existingCustomFile.absolutePath) ||
+                    (currentTableValue != null && (currentTableValue.startsWith(soundsDirPath) || currentTableValue.startsWith("/storage/")))
+
+            // Сохраняем заводское значение в бэкап, если его ещё нет
+            val bKey = backupKey(tableType, settingsKey)
+            if (!isCustom && !backupPrefs.contains(bKey)) {
+                val stockVal = currentTableValue ?: SENTINEL_ABSENT
+                backupPrefs.edit().putString(bKey, stockVal).apply()
+            }
+
+            val resolvedCurrentPath = when {
+                isCustom && existingCustomFile != null -> existingCustomFile.absolutePath
+                currentTableValue != null -> currentTableValue
+                else -> foundStockPaths[fileName]
+            }
 
             DiscoveredSound(
                 fileName = fileName,
                 localizedTitle = getLocalizedTitle(fileName),
                 category = category,
-                currentPath = currentPath,
+                currentPath = resolvedCurrentPath,
                 isCustom = isCustom,
                 settingsKey = settingsKey,
                 tableType = tableType
@@ -280,12 +329,32 @@ object SoundController {
     }
 
     /**
-     * Копирует файл через временный кэш в публичную директорию Music/PureHUB с помощью Shizuku
+     * Копирует выбранный звук с сохранением реального расширения, создает .nomedia
+     * и делает бэкап заводского значения перед перезаписью ключа
      */
-    fun installCustomSound(context: Context, targetKey: String, fileUri: Uri, tableType: TableType = TableType.GLOBAL): Boolean {
-        val fileName = "ui_sound_${targetKey}.ogg"
+    fun installCustomSound(
+        context: Context,
+        targetKey: String,
+        fileUri: Uri,
+        tableType: TableType = TableType.GLOBAL
+    ): Boolean {
+        if (!checkShizukuReady()) return false
 
-        // Используем externalCacheDir вместо cacheDir, чтобы у процесса shell (Shizuku) был доступ на чтение
+        // 1. Бэкап заводского значения перед первой перезаписью
+        val backupPrefs = getBackupPrefs(context)
+        val bKey = backupKey(tableType, targetKey)
+        if (!backupPrefs.contains(bKey)) {
+            val currentVal = getSetting(tableType, targetKey)
+            val soundsDirPath = getPublicSoundsDir().absolutePath
+            if (currentVal == null || !currentVal.startsWith(soundsDirPath)) {
+                backupPrefs.edit().putString(bKey, currentVal ?: SENTINEL_ABSENT).apply()
+            }
+        }
+
+        // 2. Определяем реальное расширение выбранного аудиофайла
+        val ext = resolveExtension(context, fileUri)
+        val fileName = "ui_sound_${targetKey}.$ext"
+
         val cacheBase = context.externalCacheDir ?: context.cacheDir
         val tempCacheFile = File(cacheBase, "temp_$fileName")
 
@@ -306,19 +375,18 @@ object SoundController {
         val targetDir = getPublicSoundsDir().absolutePath
         val destFilePath = "$targetDir/$fileName"
 
-        // Копируем файл шеллом и выставляем права 644
+        // 3. Создаём папку + .nomedia (чтобы плееры не видели UI-звуки), чистим старые расширения, копируем
         val commands = """
             mkdir -p '$targetDir' &&
+            touch '$targetDir/.nomedia' &&
+            rm -f '$targetDir/ui_sound_${targetKey}'.* &&
             cp -f '${tempCacheFile.absolutePath}' '$destFilePath' &&
+            chmod 755 '$targetDir' &&
             chmod 644 '$destFilePath'
         """.trimIndent().replace("\n", " ")
 
         val (shellCode, shellOut) = execShizukuCommand(commands)
-
-        // Удаляем временный файл после копирования
-        if (tempCacheFile.exists()) {
-            tempCacheFile.delete()
-        }
+        if (tempCacheFile.exists()) tempCacheFile.delete()
 
         if (shellCode != 0) {
             Log.e(TAG_LOG, "[Install-Error] Ошибка копирования файла через Shizuku: $shellOut")
@@ -330,25 +398,96 @@ object SoundController {
         return success
     }
 
+    /**
+     * Восстанавливает заводской путь из бэкапа (или удаляет ключ, если его не было изначально)
+     */
     fun resetCustomSound(context: Context, targetKey: String, tableType: TableType = TableType.GLOBAL): Boolean {
+        if (!checkShizukuReady()) return false
         return try {
             val targetDir = getPublicSoundsDir().absolutePath
-            val destFilePath = "$targetDir/ui_sound_${targetKey}.ogg"
+            execShizukuCommand("rm -f '$targetDir/ui_sound_${targetKey}'.*")
 
-            execShizukuCommand("rm -f '$destFilePath'")
-            deleteSetting(tableType, targetKey)
-            Log.i(TAG_LOG, "[Reset] Сброшен ключ: $targetKey ($tableType)")
-            true
+            val backupPrefs = getBackupPrefs(context)
+            val originalValue = backupPrefs.getString(backupKey(tableType, targetKey), null)
+
+            val ok = when {
+                originalValue == null || originalValue == SENTINEL_ABSENT -> deleteSetting(tableType, targetKey)
+                else -> putSetting(tableType, targetKey, originalValue)
+            }
+            Log.i(TAG_LOG, "[Reset] Ключ $targetKey ($tableType) восстановлен -> ${originalValue ?: "deleted"} (ok=$ok)")
+            ok
         } catch (e: Exception) {
             Log.e(TAG_LOG, "[Reset-Error] Ошибка сброса: ${e.message}", e)
             false
         }
     }
 
+    fun resetAllCustomSounds(context: Context, sounds: List<DiscoveredSound>): Boolean {
+        var anyChanged = false
+        sounds.filter { it.isCustom && it.settingsKey != null }.forEach { sound ->
+            if (resetCustomSound(context, sound.settingsKey!!, sound.tableType)) {
+                anyChanged = true
+            }
+        }
+        return anyChanged
+    }
+
+    /**
+     * Предпрослушивание текущего звука (штатного или кастомного)
+     */
+    fun playSoundPreview(path: String?) {
+        if (path.isNullOrBlank()) return
+        stopPreview()
+        try {
+            val file = File(path)
+            if (!file.exists() || !file.canRead()) {
+                Log.w(TAG_LOG, "[Preview] Нет прямого доступа к файлу: $path")
+                return
+            }
+            previewPlayer = MediaPlayer().apply {
+                setAudioAttributes(
+                    AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_ASSISTANCE_SONIFICATION)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                        .build()
+                )
+                setDataSource(path)
+                setOnCompletionListener { stopPreview() }
+                prepare()
+                start()
+            }
+        } catch (e: Throwable) {
+            Log.e(TAG_LOG, "[Preview] Ошибка воспроизведения $path: ${e.message}")
+            stopPreview()
+        }
+    }
+
+    fun stopPreview() {
+        try {
+            previewPlayer?.stop()
+            previewPlayer?.release()
+        } catch (_: Throwable) {}
+        previewPlayer = null
+    }
+
     fun restartSystemUIWithResult(): Boolean {
         Log.w(TAG_LOG, "[Restart] Перезапуск SystemUI...")
         val (code, out) = execShizukuCommand("am crash com.android.systemui")
-        Log.i(TAG_LOG, "[Restart] SystemUI результат: exitCode=$code, output='$out'")
-        return code == 0
+        if (code == 0) {
+            Log.i(TAG_LOG, "[Restart] SystemUI перезапущен через am crash")
+            return true
+        }
+        val (pkillCode, _) = execShizukuCommand("pkill -f com.android.systemui")
+        Log.i(TAG_LOG, "[Restart] Fallback pkill результат: exitCode=$pkillCode, prevOut='$out'")
+        return pkillCode == 0
+    }
+
+    private fun resolveExtension(context: Context, uri: Uri): String {
+        var name: String? = null
+        context.contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+            if (c.moveToFirst()) name = c.getString(0)
+        }
+        val ext = name?.substringAfterLast('.', "")?.lowercase().orEmpty()
+        return if (ext in listOf("ogg", "wav", "mp3", "m4a", "flac")) ext else "ogg"
     }
 }
