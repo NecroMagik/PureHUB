@@ -1,0 +1,46 @@
+=== PureHUB Notification Research v1.3 ===
+
+14 декабря 2026 г. 22:29:37
+Android User: 0
+
+=== system/block_notification_sound_vibration ===
+Original: 0
+Requested: 1
+WriteExitCode: 0
+Immediate: 0
+After3Seconds: 0
+RESULT: WRITE NOT CONFIRMED
+Restored: 0
+
+=== secure/vivo_notification_headsup ===
+Original: 1
+Requested: 0
+WriteExitCode: 0
+Immediate: 1
+After3Seconds: 1
+RESULT: WRITE NOT CONFIRMED
+Restored: 1
+
+=== global/heads_up_notifications_enabled ===
+Original: 1
+Requested: 0
+WriteExitCode: 0
+Immediate: 1
+After3Seconds: 1
+RESULT: WRITE NOT CONFIRMED
+Restored: 1
+
+=== secure/notification_vibration_intensity_stepless ===
+Original: 245
+Requested: 0
+WriteExitCode: 0
+Immediate: 245
+After3Seconds: 245
+RESULT: WRITE NOT CONFIRMED
+Restored: 245
+
+=== FINAL DND STATE ===
+0
+
+=== END ===
+

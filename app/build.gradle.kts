@@ -7,11 +7,8 @@ plugins {
 android {
     namespace = "com.necromagik.purehub"
     compileSdk {
-        version = release(37) {
-            minorApiLevel = 2
-        }
+        version = preview( "38.0-beta1")
     }
-
         defaultConfig {
             applicationId = "com.necromagik.purehub"
             minSdk = 29

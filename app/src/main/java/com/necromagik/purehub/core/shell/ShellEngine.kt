@@ -14,7 +14,12 @@ internal fun interface ProcessLauncher { fun start(args: List<String>): Process 
 data class ShellOutput(val exitCode: Int, val stdout: String, val stderr: String,
                        val stdoutTruncated: Boolean, val stderrTruncated: Boolean)
 
-internal class ShellEngine(private val launcher: ProcessLauncher) {
+internal class ShellEngine(
+    private val awaitExit: (Process, Long) -> Boolean = { process, nanos ->
+        process.waitFor(nanos, TimeUnit.NANOSECONDS)
+    },
+    private val launcher: ProcessLauncher
+) {
     private val slots = Semaphore(2)
     suspend fun execute(args: List<String>, timeoutMs: Long = 5000,
                         maxBytes: Int = 65536): PureResult<ShellOutput> {
@@ -53,13 +58,18 @@ internal class ShellEngine(private val launcher: ProcessLauncher) {
         val readers = Executors.newFixedThreadPool(2) { task -> Thread(task, "PureHUB-shell-reader").apply { isDaemon = true } }
         var process: Process? = null
         var completed = false
+        var phase = "launch"
         try {
             val p = launcher.start(args)
             process = p
+            phase = "stdin"
             p.outputStream.close()
+            phase = "capture"
             val stdout = readers.submit(Callable { capture(p.inputStream, limit) })
             val stderr = readers.submit(Callable { capture(p.errorStream, limit) })
-            if (!p.waitFor(remaining(), TimeUnit.NANOSECONDS)) throw TimeoutException()
+            phase = "wait"
+            if (!awaitExit(p, remaining())) throw TimeoutException()
+            phase = "drain"
             val out = stdout.get(remaining(), TimeUnit.NANOSECONDS)
             val err = stderr.get(remaining(), TimeUnit.NANOSECONDS)
             completed = true
@@ -70,8 +80,9 @@ internal class ShellEngine(private val launcher: ProcessLauncher) {
             return PureResult.Failure(PureError(PureErrorCode.TIMEOUT, "Command deadline exceeded"))
         } catch (_: SecurityException) {
             return PureResult.Failure(PureError(PureErrorCode.PERMISSION_DENIED, "Command denied"))
-        } catch (_: Exception) {
-            return PureResult.Failure(PureError(PureErrorCode.IO, "Command execution failed"))
+        } catch (e: Exception) {
+            val cause = if (e is ExecutionException) e.cause ?: e else e
+            return PureResult.Failure(PureError(PureErrorCode.IO, "Command failed at $phase (${cause.javaClass.simpleName})"))
         } finally {
             if (!completed) {
                 // Best effort: remote Binder calls and descendant processes are not bounded by this deadline.

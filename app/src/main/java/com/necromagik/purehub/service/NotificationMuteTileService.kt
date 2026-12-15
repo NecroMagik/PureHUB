@@ -3,48 +3,36 @@ package com.necromagik.purehub.service
 import android.graphics.drawable.Icon
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
-import android.util.Log
 import com.necromagik.purehub.R
+import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.collect
 
 class NotificationMuteTileService : TileService() {
-
-    companion object {
-        private const val TAG = "PureHUB-NotifTile"
-    }
-
+    private var listening: Job? = null
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     override fun onStartListening() {
         super.onStartListening()
-        Log.d(TAG, "[Lifecycle] onStartListening: currentMuted=${NotificationMuteController.isMuted}")
-        NotificationMuteController.onMuteChangedListener = {
-            updateTileState()
-        }
-        updateTileState()
+        NotificationMuteController.start(applicationContext)
+        listening?.cancel()
+        listening = scope.launch { NotificationMuteController.state.collect { updateTile(it) } }
+        NotificationMuteController.refresh()
     }
-
     override fun onStopListening() {
+        listening?.cancel(); listening = null
         super.onStopListening()
-        Log.d(TAG, "[Lifecycle] onStopListening")
     }
-
-    override fun onClick() {
-        super.onClick()
-        val nextState = !NotificationMuteController.isMuted
-        Log.i(TAG, "[Click] Нажата плитка глушения. Переключение в: $nextState")
-        NotificationMuteController.setNotificationsMuted(nextState)
-        updateTileState()
-    }
-
-    private fun updateTileState() {
-        val tile = qsTile ?: run {
-            Log.w(TAG, "[UI] updateTileState: qsTile == null")
-            return
+    override fun onDestroy() { scope.cancel(); super.onDestroy() }
+    override fun onClick() { super.onClick(); NotificationMuteController.toggle() }
+    private fun updateTile(value: NotificationMuteState) {
+        val tile = qsTile ?: return
+        tile.state = when {
+            value.busy || !value.canToggle -> Tile.STATE_UNAVAILABLE
+            value.pending -> Tile.STATE_ACTIVE
+            else -> Tile.STATE_INACTIVE
         }
-        val muted = NotificationMuteController.isMuted
-        tile.state = if (muted) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
-        tile.label = if (muted) "Баннеры скрыты" else "Уведомления"
-        tile.subtitle = if (muted) "Без звука и окон" else "Стандартно"
+        tile.label = "Уведомления"
+        tile.subtitle = if (value.busy) "Выполняется…" else value.message
         tile.icon = Icon.createWithResource(this, R.drawable.ic_notification_mute)
         tile.updateTile()
-        Log.d(TAG, "[UI] Тайл обновлен: state=${tile.state}, label=${tile.label}")
     }
 }

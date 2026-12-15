@@ -16,6 +16,9 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import com.necromagik.purehub.core.privilege.PrivilegeManager
 import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.Job
 import com.necromagik.purehub.core.shell.PureShell
 import com.necromagik.purehub.core.PureResult
 
@@ -54,8 +57,16 @@ class MainViewModel : ViewModel() {
 
     fun checkShizukuStatus() = PrivilegeManager.refresh()
 
+    private var snapshotJob: Job? = null
+
     fun logProcessSnapshot(stage: String) {
-        viewModelScope.launch(Dispatchers.IO) {
+        if (snapshotJob?.isActive == true) return
+        snapshotJob = viewModelScope.launch(Dispatchers.IO) {
+            val ready = withTimeoutOrNull(3000L) { PrivilegeManager.state.first { it.ready } }
+            if (ready == null) {
+                Log.i(TAG, "[Snapshot] $stage: skipped (privilege not ready)")
+                return@launch
+            }
             when (val result = PureShell.processSnapshot()) {
                 is PureResult.Success -> {
                     val output = result.value
@@ -68,7 +79,7 @@ class MainViewModel : ViewModel() {
                         }.forEach { Log.d(TAG, it) }
                     }
                 }
-                is PureResult.Failure -> Log.w(TAG, "[Snapshot] $stage: ${result.error.code}")
+                is PureResult.Failure -> Log.w(TAG, "[Snapshot] $stage: ${result.error.code}: ${result.error.message}")
             }
         }
     }

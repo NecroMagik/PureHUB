@@ -1,0 +1,5 @@
+{
+  "global/heads_up_notifications_enabled": "1",
+  "secure/vivo_notification_headsup": "1",
+  "system/block_notification_sound_vibration": "0"
+}

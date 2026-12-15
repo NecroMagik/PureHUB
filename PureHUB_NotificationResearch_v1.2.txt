@@ -1,0 +1,82 @@
+=== PureHUB Notification Research v1.2 ===
+
+14 декабря 2026 г. 22:21:06
+
+=== ORIGINAL SETTINGS ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+
+=== BASELINE ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+RESULT: BASELINE
+Banner=y
+Sound=n
+Vibration=y
+Shade=y
+
+=== system/block_notification_sound_vibration ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+RESULT: system/block_notification_sound_vibration
+Banner=y
+Sound=n
+Vibration=y
+Shade=y
+
+=== secure/vivo_notification_headsup ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+RESULT: secure/vivo_notification_headsup
+Banner=y
+Sound=n
+Vibration=y
+Shade=y
+
+=== global/heads_up_notifications_enabled ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+RESULT: global/heads_up_notifications_enabled
+Banner=n
+Sound=n
+Vibration=y
+Shade=y
+
+=== COMBINED MODE ===
+
+=== COMBINED ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+RESULT: COMBINED
+Banner=n
+Sound=n
+Vibration=y
+Shade=y
+
+Calls=y
+Alarm=y
+
+=== RESTORE ORIGINAL SETTINGS ===
+system/block_notification_sound_vibration = 0
+secure/vivo_notification_headsup = 1
+global/heads_up_notifications_enabled = 1
+zen_mode = 0
+
+=== END ===
+

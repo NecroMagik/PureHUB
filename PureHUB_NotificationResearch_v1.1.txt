@@ -1,0 +1,3237 @@
+=== PureHUB Notification Research v1.1 ===
+
+14 декабря 2026 г. 22:15:54
+
+=== ADB CHECK ===
+
+=== DEVICE ===
+ro.product.manufacturer = vivo
+ro.product.model = V2515
+ro.build.version.release = 17
+ro.build.version.sdk = 37
+ro.vivo.os.version = 17.0
+ro.build.version.oplusrom = 
+
+=== NOTIFICATION SETTINGS ===
+
+--- system ---
+
+IgnoreCase : True
+LineNumber : 20
+Line       : alarm_alert=content://media/internal/audio/media/1000002010?title=Fine%20Day&canonical=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 21
+Line       : alarm_alert_set=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 22
+Line       : alert_time=-1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 23
+Line       : allow_notification_applist=com.discord;com.google.android.gm;com.whatsapp;com.google.android.apps.messaging;
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 32
+Line       : apply_ramping_ringer=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 96
+Line       : block_notification_sound_vibration=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 182
+Line       : disable_vibration_dynamic_message_sim1=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 183
+Line       : disable_vibration_dynamic_message_sim2=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 184
+Line       : disable_vibration_dynamic_phone_sim1=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 185
+Line       : disable_vibration_dynamic_phone_sim2=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 257
+Line       : gamecube_block_notification_blacklist=com.google.android.dialer
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 258
+Line       : gamecube_block_notification_on=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 270
+Line       : global_animation_le_custom_notification_multi_color=1|-16743075|-16187499|2147483647|2147483647|2147483647|2147483647|2147483647|2147483647|2147483647|2147483647
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 271
+Line       : global_animation_le_custom_notification_single_color=1|-16738718|2147483647|2147483647|2147483647|2147483647
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 274
+Line       : global_animation_le_notification_all_app_switch=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 275
+Line       : global_animation_le_notification_alpha=100
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 276
+Line       : global_animation_le_notification_apply_color=0|-16738718|0|0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 277
+Line       : global_animation_le_notification_color=118
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 278
+Line       : global_animation_le_notification_duration=2000
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 279
+Line       : global_animation_le_notification_package_white_list=com.whatsapp;com.vkontakte.android;
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 280
+Line       : global_animation_le_notification_style=2005
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 281
+Line       : global_animation_le_notification_width=21
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 324
+Line       : key_vibrate_state=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 325
+Line       : keyboard_vibration_enabled=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 359
+Line       : media_vibration_intensity=3
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 369
+Line       : mode_ringer_ext=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 370
+Line       : mode_ringer_streams_affected=422
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 392
+Line       : notification_cooldown_enabled=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 393
+Line       : notification_light_pulse=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 394
+Line       : notification_sound=content://media/internal/audio/media/1000002039?title=Encounter&canonical=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 395
+Line       : notification_sound_set=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 396
+Line       : notification_wake_nightpearl=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 397
+Line       : notification_wake_nightpearl_init_flag=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 398
+Line       : notification_wake_up=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 409
+Line       : phonecall_silent=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 435
+Line       : ring_vibration_intensity=2
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 437
+Line       : ringermode=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 451
+Line       : screen_flash_notification=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 452
+Line       : screen_flash_notification_color_global=1728052992
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 460
+Line       : screenrecord_dnd=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 483
+Line       : show_keyguard_notification_detail_master_switch=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 506
+Line       : statusbar_notification_icon_redraw=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 513
+Line       : supportLowBatteryNotification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 555
+Line       : touch_vibration_style=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 575
+Line       : vibrate_in_silent=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 576
+Line       : vibrate_when_ringing=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 577
+Line       : vibrate_with_ring_update_ui=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 578
+Line       : vibratemode=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 579
+Line       : vibration_effect_normal=com.levelinfinite.sgameGlobal.vivo:com.levelinfinite.sgameGlobal:com.levelinfinite.sgameGlobal.midaspay:com.tencent.tmgp.sgame:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 580
+Line       : vibration_mode_phone_sim1=11
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 581
+Line       : vibrator4d_speedmobile_acceleration=com.tencent.tmgp.speedmobile:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 582
+Line       : vibrator4d_speedmobile_crash=com.tencent.tmgp.speedmobile:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 583
+Line       : vibrator4d_speedmobile_drift=com.tencent.tmgp.speedmobile:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 637
+Line       : vivo_notification_permission_request=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 665
+Line       : vivo_vibrate_on=5
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 682
+Line       : volume_notification=5
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 683
+Line       : volume_notification_bt_a2dp=11
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 684
+Line       : volume_notification_speaker=9
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 708
+Line       : whether_support_notification_permission=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+--- secure ---
+
+IgnoreCase : True
+LineNumber : 25
+Line       : adaptive_power_notification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 35
+Line       : aod_notification_current_status=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 36
+Line       : aod_notification_follow_keyguard_type=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 38
+Line       : apm_wifi_enabled_notification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 39
+Line       : apm_wifi_notification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 73
+Line       : charging_vibration_enabled=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 139
+Line       : dnd_settings_migrated=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 159
+Line       : enabled_notification_listeners=com.appsfolder.livebridge/com.appsfolder.livebridge.liveupdate.LiveUpdateNotificationListenerService:com.google.android.projection.gearhead/com.google.android.gearhead.notifications.SharedNotificationListenerManager$ListenerService:com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.gms/com.google.android.gms.auth.proximity.phonehub.PhoneHubNotificationListenerService:ru.sberbankmobile/ru.sberbank.mobile.feature.bizone.callerid.impl.presentation.notifications.CallerIdNotificationListenerService:com.google.ambient.streaming/com.google.ambient.streaming.service.CdsNotificationListenerService:com.android.launcher/com.android.launcher3.notification.NotificationListener:com.android.launcher3/com.android.launcher3.notification.NotificationListener:com.heytap.health.international/com.google.android.libraries.wear.companion.notification.service.CompanionNotificationListenerService:com.vivo.pushservice/com.vivo.push.util.NotificationMonitor:com.heytap.health.international/com.heytap.health.watch.commonnotification.HeytapNotificationListenerService:com.samruston.buzzkill/com.samruston.buzzkill.background.service.NotificationService
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 186
+Line       : floating_ball_hidden_function_order=open_menu;vivo_note;wisdom_desktop;vivo_scan;sound_recorder;lock_screen;volume_up;volume_down;silent_mode;back;recent;home;notification;split_screen;custom_func;file_transfer
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 201
+Line       : full_screen_aod_notification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 259
+Line       : key_headsup_snooze_type=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 270
+Line       : keyguard_notification_style=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 300
+Line       : lock_screen_allow_private_notifications=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 302
+Line       : lock_screen_show_notifications=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 303
+Line       : lock_screen_show_only_unseen_notifications=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 320
+Line       : manual_ringer_toggle_count=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 361
+Line       : navigation_vibrate=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 373
+Line       : notification_and_upslide_order=notification;control_center
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 374
+Line       : notification_badging=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 375
+Line       : notification_bubbles=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 376
+Line       : notification_history_enabled=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 377
+Line       : notification_vibration_intensity_stepless=245
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 414
+Line       : preference_update=screenoff_switch;screenon_switch;custom_time_category;custom_time_switch;notification_category;notification_switch;notification_app_settings;notification_style_settings;virtual_light_settings;time_switch;start_preference;end_preference;incoming_switch;incoming_animation;notification_category;virtual_notification_switch;notification_apps_preference;notification_animation;
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 431
+Line       : ring_vibration_intensity_stepless=245
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 439
+Line       : screen_off_clock_notification_list={"notificationList":[],"version":0}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 440
+Line       : screen_off_remind_aod_notification_type=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 500
+Line       : status_bar_show_vibrate_icon=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 516
+Line       : super_qs_tiles={"items":[{"size":"SIZE_2x2","slot":{"column":0,"row":0},"spec":"connect_group"},{"size":"SIZE_2x2","slot":{"column":2,"row":0},"spec":"music"},{"size":"SIZE_1x2","slot":{"column":0,"row":2},"spec":"volume_group"},{"size":"SIZE_2x1","slot":{"column":3,"row":2},"spec":"light_seek_bar"},{"size":"SIZE_2x1","slot":{"column":2,"row":2},"spec":"volume_seek_bar"},{"size":"SIZE_1x2","slot":{"column":0,"row":3},"spec":"dnd"},{"size":"SIZE_1x4","slot":{"column":0,"row":4},"spec":"iot"},{"childItems":[{"size":"SIZE_1x1","spec":"offline"},{"size":"SIZE_1x1","spec":"rotation"},{"size":"SIZE_1x1","spec":"flashlight"},{"size":"SIZE_1x1","spec":"location"},{"size":"SIZE_1x1","spec":"hotspot"},{"size":"SIZE_1x1","spec":"controls"},{"size":"SIZE_1x1","spec":"wallet"},{"size":"SIZE_1x1","spec":"vivo_share"},{"size":"SIZE_1x1","spec":"calculator"},{"size":"SIZE_1x1","spec":"game_mode"},{"size":"SIZE_1x1","spec":"scanner"},{"size":"SIZE_1x1","spec":"speedup"},{"size":"SIZE_1x1","spec":"custom(com.microsoft.appmanager/.quicksettings.WindowsLinkTileService)"},{"size":"SIZE_1x1","spec":"eye_mode"},{"size":"SIZE_1x1","spec":"night_mode"},{"size":"SIZE_1x1","spec":"smart_short"},{"size":"SIZE_1x1","spec":"lower_power_mode"},{"size":"SIZE_1x1","spec":"power_off"},{"size":"SIZE_1x1","spec":"vo_wifi_1"},{"size":"SIZE_1x1","spec":"vo_wifi_2"}],"size":"SIZE_1x4","slot":{"column":0,"row":5},"spec":"recycle_group"}]}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 520
+Line       : superx_notification_com_android_BBKClock=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 521
+Line       : superx_notification_com_android_bbksoundrecorder=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 522
+Line       : superx_notification_com_android_mms=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 523
+Line       : superx_notification_com_android_printspooler=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 524
+Line       : superx_notification_com_vivo_assistant=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 525
+Line       : superx_notification_com_vivo_easyshare=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 526
+Line       : superx_notification_com_vivo_exhealth=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 527
+Line       : superx_notification_com_vivo_gamecube=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 528
+Line       : superx_notification_com_vivo_imanager=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 529
+Line       : superx_notification_com_vivo_pcsuite=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 530
+Line       : superx_notification_com_vivo_share=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 531
+Line       : superx_notification_com_vivo_smartshot=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 532
+Line       : superx_notification_com_vivo_xspace=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 535
+Line       : support_custom_ignore_notification_for_superx=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 536
+Line       : support_custom_ignored_foreground_notification=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 538
+Line       : support_custom_notification_always_expand=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 539
+Line       : support_custom_notification_priority=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 540
+Line       : support_custom_notification_tint_icon=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 541
+Line       : support_force_show_notification_on_keyguard=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 544
+Line       : support_ongoing_notification_on_keyguard=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 550
+Line       : swipe_bottom_to_notification_enabled=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 559
+Line       : sysui_qs_tiles=wifi,hotspot,cellular,bluetooth,flashlight,ring_vibrate_silent,nfc,battery,custom(com.google.android.gms/.nearby.sharing.SharingTileService),screen_record,cameratoggle,custom(com.punicapp.whoosh/.wkey.WKeyTileService),rotation,custom(com.samruston.buzzkill/.integrations.shortcuts.TriggerTileService),custom(com.shazam.android/.service.tagging.AutoTaggingTileService),custom(com.oplus.linker/.synergy.service.SynergyTileService),night_mode,vivo_share,location,offline,dnd,wireless,custom(com.necromagik.purehub/.service.CaffeineTileService),custom(com.necromagik.purehub/.service.NotificationMuteTileService)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 563
+Line       : sysui_volume_down_silent=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 564
+Line       : sysui_volume_up_silent=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 572
+Line       : tips_show_freeze_notification_completed=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 662
+Line       : vivo_notification_badging_display_type=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 663
+Line       : vivo_notification_headsup=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 664
+Line       : vivo_notification_sort_mode=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+--- global ---
+
+IgnoreCase : True
+LineNumber : 6
+Line       : Phenotype_flags=activity_starts_logging_enabled:alarm_manager_constants:alarm_manager_dummy_flags:always_on_display_constants:anomaly_config:anomaly_config_version:anomaly_detection_constants:app_idle_constants:app_standby_enabled:backup_agent_timeout_parameters:battery_stats_constants:battery_tip_constants:binder_calls_stats:ble_scan_balanced_interval_ms:ble_scan_balanced_window_ms:ble_scan_low_power_interval_ms:ble_scan_low_power_window_ms:blocking_helper_dismiss_to_view_ratio:blocking_helper_streak_limit:emergency_call_codes_data:emergency_gesture_power_button_cooldown_period_ms:gnss_satellite_blocklist:hybrid_sysui_battery_warning_flags:job_scheduler_constants:job_scheduler_quota_controller_constants:job_scheduler_time_controller_constants:location_background_throttle_interval_ms:location_ignore_settings_package_whitelist:network_watchlist_enabled:night_display_forced_auto_mode_available:notification_snooze_options:phenotype_test_setting:settings_use_external_provider_api:settings_use_psd_api:smart_replies_in_notifications_flags:sqlite_compatibility_wal_flags:sys_uidcpupower:text_classifier_constants:zram_enabled
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 7
+Line       : ZEN_MODE_ON_SET_RINGER_MODE_PKG=com.android.systemui
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 87
+Line       : bluetooth_sanitized_exposure_notification_supported=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 122
+Line       : com.bbk.updater.silent=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 174
+Line       : disable_screen_share_protections_for_apps_and_notifications=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 248
+Line       : heads_up_notifications_enabled=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 313
+Line       : mode_ringer=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 331
+Line       : notification_snooze_options=null
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 390
+Line       : show_notification_channel_warnings=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 396
+Line       : smart_replies_in_notifications_flags=enabled=true,max_squeeze_remeasure_attempts=3,requires_targeting_p=true
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 460
+Line       : vibrate_mode_by_recorder=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 531
+Line       : wifi_networks_available_notification_on=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 548
+Line       : zen_mode=0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 549
+Line       : zen_mode_config_etag=1944392030
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 550
+Line       : zen_mode_ringer_level=1
+Filename   : InputStream
+Path       : InputStream
+Pattern    : notification|heads.?up|banner|vibrat|zen_mode|ringer|silent|dnd|interruption|alert|peek|volume_link
+Context    : 
+Matches    : {0}
+
+
+=== AUDIO STREAMS ===
+
+IgnoreCase : True
+LineNumber : 602
+Line       : 12-14 22:09:13:523 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 603
+Line       : 12-14 22:09:15:318 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 606
+Line       : 12-14 22:09:15:327 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 607
+Line       : 12-14 22:09:16:484 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 608
+Line       : 12-14 22:09:16:485 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 611
+Line       : 12-14 22:09:20:614 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 614
+Line       : 12-14 22:09:20:619 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 615
+Line       : 12-14 22:09:27:000 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 618
+Line       : 12-14 22:09:27:002 setForceUse(FOR_VIBRATE_RINGING, FORCE_NONE) due to updateStreamMuteFromRingerMode() from u/pid:1000/2653
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 637
+Line       : - STREAM_SYSTEM (aliased to: STREAM_RING):
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 648
+Line       : - STREAM_RING:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 656
+Line       :    Volume Group: AUDIO_STREAM_RING
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 670
+Line       : - STREAM_ALARM:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 678
+Line       :    Volume Group: AUDIO_STREAM_ALARM
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 681
+Line       : - STREAM_NOTIFICATION:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 689
+Line       :    Volume Group: AUDIO_STREAM_NOTIFICATION
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 692
+Line       : - STREAM_SYSTEM_ENFORCED (aliased to: STREAM_RING):
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 703
+Line       : - STREAM_DTMF (aliased to: STREAM_RING):
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 714
+Line       : - STREAM_TTS (aliased to: STREAM_MUSIC):
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 725
+Line       : - STREAM_ACCESSIBILITY (aliased to: STREAM_MUSIC):
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 781
+Line       : - VOLUME GROUP AUDIO_STREAM_NOTIFICATION:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 787
+Line       :    Streams: STREAM_NOTIFICATION 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 788
+Line       : - VOLUME GROUP AUDIO_STREAM_ALARM:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 794
+Line       :    Streams: STREAM_ALARM 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 802
+Line       : - VOLUME GROUP AUDIO_STREAM_RING:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 808
+Line       :    Streams: STREAM_RING 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 842
+Line       : - ringer mode affected streams = 0x1a6 (STREAM_SYSTEM,STREAM_RING,STREAM_NOTIFICATION,STREAM_SYSTEM_ENFORCED,STREAM_DTMF)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 843
+Line       : - ringer mode muted streams = 0x1a6 (STREAM_SYSTEM,STREAM_RING,STREAM_NOTIFICATION,STREAM_SYSTEM_ENFORCED,STREAM_DTMF)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 850
+Line       : 12-14 17:57:39:167 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:7) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 853
+Line       : 12-14 17:57:39:384 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:6) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 856
+Line       : 12-14 17:57:39:580 sending VOLUME_CHANGED stream:STREAM_MUSIC index:4 (was:5) aliased streams: STREAM_ACCESSIBILITY:5 STREAM_TTS:4 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 859
+Line       : 12-14 17:57:39:848 sending VOLUME_CHANGED stream:STREAM_MUSIC index:3 (was:4) aliased streams: STREAM_ACCESSIBILITY:4 STREAM_TTS:3 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 862
+Line       : 12-14 17:57:42:908 sending VOLUME_CHANGED stream:STREAM_MUSIC index:4 (was:3) aliased streams: STREAM_ACCESSIBILITY:5 STREAM_TTS:4 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 865
+Line       : 12-14 18:08:44:465 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:4) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 868
+Line       : 12-14 18:08:44:825 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 871
+Line       : 12-14 18:08:45:180 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 874
+Line       : 12-14 18:08:45:530 sending VOLUME_CHANGED stream:STREAM_MUSIC index:8 (was:7) aliased streams: STREAM_ACCESSIBILITY:9 STREAM_TTS:8 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 877
+Line       : 12-14 18:08:45:815 sending VOLUME_CHANGED stream:STREAM_MUSIC index:9 (was:8) aliased streams: STREAM_ACCESSIBILITY:9 STREAM_TTS:9 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 884
+Line       : 12-14 21:56:00:343 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:8) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 886
+Line       : 12-14 21:56:01:160 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:7) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 888
+Line       : 12-14 21:56:01:478 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:6) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 890
+Line       : 12-14 21:56:06:835 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 892
+Line       : 12-14 21:56:07:065 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 894
+Line       : 12-14 21:56:07:107 sending VOLUME_CHANGED stream:STREAM_MUSIC index:8 (was:7) aliased streams: STREAM_ACCESSIBILITY:9 STREAM_TTS:8 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 896
+Line       : 12-14 21:56:07:129 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:8) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 899
+Line       : 12-14 21:56:08:016 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 901
+Line       : 12-14 21:56:08:265 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 903
+Line       : 12-14 21:56:08:304 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:7) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 906
+Line       : 12-14 21:56:09:183 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 908
+Line       : 12-14 21:56:09:438 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 910
+Line       : 12-14 21:56:09:483 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:7) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 913
+Line       : 12-14 21:56:11:094 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 915
+Line       : 12-14 21:56:11:343 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 917
+Line       : 12-14 21:56:11:397 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:7) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 920
+Line       : 12-14 21:56:13:319 sending VOLUME_CHANGED stream:STREAM_MUSIC index:4 (was:5) aliased streams: STREAM_ACCESSIBILITY:5 STREAM_TTS:4 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 922
+Line       : 12-14 21:56:13:573 sending VOLUME_CHANGED stream:STREAM_MUSIC index:3 (was:4) aliased streams: STREAM_ACCESSIBILITY:4 STREAM_TTS:3 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 924
+Line       : 12-14 21:56:13:619 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:3) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 928
+Line       : 12-14 21:57:40:462 sending VOLUME_CHANGED stream:STREAM_MUSIC index:6 (was:5) aliased streams: STREAM_ACCESSIBILITY:7 STREAM_TTS:6 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 930
+Line       : 12-14 21:57:40:698 sending VOLUME_CHANGED stream:STREAM_MUSIC index:7 (was:6) aliased streams: STREAM_ACCESSIBILITY:8 STREAM_TTS:7 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 932
+Line       : 12-14 21:57:40:743 sending VOLUME_CHANGED stream:STREAM_MUSIC index:8 (was:7) aliased streams: STREAM_ACCESSIBILITY:9 STREAM_TTS:8 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 934
+Line       : 12-14 21:57:40:761 sending VOLUME_CHANGED stream:STREAM_MUSIC index:5 (was:8) aliased streams: STREAM_ACCESSIBILITY:6 STREAM_TTS:5 
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 937
+Line       : 12-14 22:01:34:792 setStreamVolume(stream:STREAM_NOTIFICATION index:5 flags:0x0 oldIndex:9) from com.android.server.media
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 940
+Line       : 12-14 22:02:00:071 setStreamVolume(stream:STREAM_NOTIFICATION index:5 flags:0x0 oldIndex:9) from com.android.server.media
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 950
+Line       : 12-14 22:01:39:735 STREAM_SYSTEM muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 951
+Line       : 12-14 22:01:39:738 RingerZenMutedStreams 0x26 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 952
+Line       : 12-14 22:01:39:740 STREAM_DTMF muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 953
+Line       : 12-14 22:01:39:753 STREAM_SYSTEM_ENFORCED muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 954
+Line       : 12-14 22:01:39:754 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 955
+Line       : 12-14 22:02:00:024 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 956
+Line       : 12-14 22:02:00:034 STREAM_DTMF unmuting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 957
+Line       : 12-14 22:02:00:048 STREAM_SYSTEM_ENFORCED unmuting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 958
+Line       : 12-14 22:02:00:049 STREAM_NOTIFICATION unmuting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 959
+Line       : 12-14 22:02:00:051 STREAM_RING unmuting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 960
+Line       : 12-14 22:02:00:057 STREAM_SYSTEM unmuting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 961
+Line       : 12-14 22:02:00:061 RingerZenMutedStreams 0x0 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 962
+Line       : 12-14 22:04:27:283 STREAM_DTMF muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 963
+Line       : 12-14 22:04:27:296 STREAM_SYSTEM_ENFORCED muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 964
+Line       : 12-14 22:04:27:325 STREAM_NOTIFICATION muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 965
+Line       : 12-14 22:04:27:357 STREAM_RING muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 966
+Line       : 12-14 22:04:27:398 STREAM_SYSTEM muting by updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 967
+Line       : 12-14 22:04:27:406 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 968
+Line       : 12-14 22:09:11:832 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 969
+Line       : 12-14 22:09:11:841 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 970
+Line       : 12-14 22:09:13:512 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 971
+Line       : 12-14 22:09:13:521 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 972
+Line       : 12-14 22:09:15:313 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 973
+Line       : 12-14 22:09:15:319 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 974
+Line       : 12-14 22:09:16:477 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 975
+Line       : 12-14 22:09:16:479 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 976
+Line       : 12-14 22:09:20:609 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 977
+Line       : 12-14 22:09:20:619 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 978
+Line       : 12-14 22:09:26:989 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 979
+Line       : 12-14 22:09:26:995 RingerZenMutedStreams 0x1a6 from updateStreamMuteFromRingerMode
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1070
+Line       :   mUseVolumeGroupAliases=false
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1081
+Line       :   mNotifAliasRing=false
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1208
+Line       : 	com.android.media.audio.streamAssistantNotAliasedToMusic:true
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1379
+Line       :     Name: AUDIO_STREAM_NOTIFICATION Id: 7
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1385
+Line       :     Name: AUDIO_STREAM_ALARM Id: 8
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1398
+Line       :     Name: AUDIO_STREAM_RING Id: 10
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1437
+Line       : 	AudioAttributes: usage=USAGE_NOTIFICATION_RINGTONE content=CONTENT_TYPE_UNKNOWN flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null forVolume: true stream: STREAM_RING(2)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1439
+Line       : 	AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_UNKNOWN flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null forVolume: true stream: STREAM_ALARM(4)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 1441
+Line       : 	AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_UNKNOWN flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null forVolume: true stream: STREAM_NOTIFICATION(5)
+Filename   : InputStream
+Path       : InputStream
+Pattern    : STREAM_NOTIFICATION|STREAM_RING|STREAM_ALARM|mStreamVolumeAlias|mRingerMode|alias
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+=== VIBRATION SETTINGS ===
+
+IgnoreCase : True
+LineNumber : 2
+Line       :   VibrationSettings:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 6
+Line       :     ringerMode = vibrate
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 16
+Line       :       NOTIFICATION = MEDIUM, default: MEDIUM
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 29
+Line       :       requestVibrationParamsForUsages = [ALARM, RINGTONE, NOTIFICATION, COMMUNICATION_REQUEST]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 143
+Line       :     NOTIFICATION:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 144
+Line       :       12-14 21:05:01.379 |   effect | cancelled_by_app_ops | duration:   141ms | start: 21:05:01.382 | end: 21:05:01.520 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 145
+Line       :       12-14 21:05:44.571 |   effect | cancelled_by_app_ops | duration:   137ms | start: 21:05:44.572 | end: 21:05:44.708 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 146
+Line       :       12-14 21:08:12.465 |   effect | cancelled_by_app_ops | duration:   160ms | start: 21:08:12.467 | end: 21:08:12.625 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 147
+Line       :       12-14 21:08:25.224 |   effect |    cancelled_by_user | duration:   165ms | start: 21:08:25.227 | end: 21:08:25.389 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 148
+Line       :       12-14 21:08:56.335 |   effect | cancelled_by_app_ops | duration:   140ms | start: 21:08:56.336 | end: 21:08:56.474 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 149
+Line       :       12-14 21:10:23.404 |   effect | cancelled_by_app_ops | duration:   162ms | start: 21:10:23.406 | end: 21:10:23.567 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 150
+Line       :       12-14 21:10:39.061 |   effect | cancelled_by_app_ops | duration:   142ms | start: 21:10:39.063 | end: 21:10:39.202 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 151
+Line       :       12-14 21:13:32.161 |   effect | cancelled_by_app_ops | duration:   157ms | start: 21:13:32.163 | end: 21:13:32.318 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 152
+Line       :       12-14 21:30:13.248 |   effect | cancelled_by_app_ops | duration:   171ms | start: 21:30:13.253 | end: 21:30:13.419 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 153
+Line       :       12-14 21:30:26.579 |   effect | cancelled_by_app_ops | duration:   159ms | start: 21:30:26.581 | end: 21:30:26.738 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 154
+Line       :       12-14 21:33:47.357 |   effect | cancelled_by_app_ops | duration:   160ms | start: 21:33:47.358 | end: 21:33:47.517 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 155
+Line       :       12-14 21:35:26.835 |   effect | cancelled_by_app_ops | duration:   154ms | start: 21:35:26.837 | end: 21:35:26.988 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 156
+Line       :       12-14 21:39:13.461 |   effect | cancelled_by_app_ops | duration:   145ms | start: 21:39:13.466 | end: 21:39:13.607 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 157
+Line       :       12-14 21:43:41.404 |   effect | cancelled_by_app_ops | duration:   137ms | start: 21:43:41.405 | end: 21:43:41.541 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 158
+Line       :       12-14 21:43:49.988 |   effect | cancelled_by_app_ops | duration:   139ms | start: 21:43:49.990 | end: 21:43:50.127 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 159
+Line       :       12-14 21:46:33.218 |   effect | cancelled_by_app_ops | duration:   161ms | start: 21:46:33.219 | end: 21:46:33.378 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 160
+Line       :       12-14 21:52:35.492 |   effect | cancelled_by_app_ops | duration:   137ms | start: 21:52:35.494 | end: 21:52:35.629 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 161
+Line       :       12-14 21:52:38.762 |   effect | cancelled_by_app_ops | duration:   138ms | start: 21:52:38.764 | end: 21:52:38.900 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 162
+Line       :       12-14 21:53:12.476 |   effect | cancelled_by_app_ops | duration:   136ms | start: 21:53:12.478 | end: 21:53:12.612 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 163
+Line       :       12-14 21:55:03.050 |   effect | cancelled_by_app_ops | duration:   141ms | start: 21:55:03.052 | end: 21:55:03.192 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 340
+Line       :     NOTIFICATION:
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 341
+Line       :       12-14 19:16:42.265 |   effect |    cancelled_by_user | duration:   156ms | start: 19:16:42.266 | end: 19:16:42.421 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 342
+Line       :       12-14 19:17:18.346 |   effect | cancelled_by_app_ops | duration:   155ms | start: 19:17:18.347 | end: 19:17:18.501 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 343
+Line       :       12-14 19:17:25.743 |   effect | cancelled_by_app_ops | duration:   156ms | start: 19:17:25.744 | end: 19:17:25.899 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 344
+Line       :       12-14 19:21:42.249 |   effect |    cancelled_by_user | duration:   171ms | start: 19:21:42.250 | end: 19:21:42.419 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 345
+Line       :       12-14 19:22:02.372 |   effect | cancelled_by_app_ops | duration:   159ms | start: 19:22:02.373 | end: 19:22:02.532 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 346
+Line       :       12-14 19:22:22.733 |   effect | cancelled_by_app_ops | duration:   135ms | start: 19:22:22.735 | end: 19:22:22.868 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 347
+Line       :       12-14 19:22:40.482 |   effect |             finished | duration:   462ms | start: 19:22:40.483 | end: 19:22:40.944 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 348
+Line       :       12-14 19:24:45.803 |   effect | cancelled_by_app_ops | duration:   164ms | start: 19:24:45.806 | end: 19:24:45.966 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 349
+Line       :       12-14 19:27:11.404 |   effect | cancelled_by_app_ops | duration:   156ms | start: 19:27:11.405 | end: 19:27:11.560 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 350
+Line       :       12-14 19:30:14.194 |   effect | cancelled_by_app_ops | duration:   158ms | start: 19:30:14.195 | end: 19:30:14.352 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 351
+Line       :       12-14 19:31:05.372 |   effect | cancelled_by_app_ops | duration:   157ms | start: 19:31:05.373 | end: 19:31:05.528 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 352
+Line       :       12-14 19:32:58.337 |   effect | cancelled_by_app_ops | duration:   158ms | start: 19:32:58.339 | end: 19:32:58.495 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 353
+Line       :       12-14 19:33:31.538 |   effect | cancelled_by_app_ops | duration:   136ms | start: 19:33:31.539 | end: 19:33:31.674 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 354
+Line       :       12-14 19:37:15.549 |   effect | cancelled_by_app_ops | duration:   167ms | start: 19:37:15.553 | end: 19:37:15.716 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 355
+Line       :       12-14 19:40:01.658 |   effect | cancelled_by_app_ops | duration:   143ms | start: 19:40:01.661 | end: 19:40:01.800 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 356
+Line       :       12-14 19:40:55.857 |   effect | cancelled_by_app_ops | duration:   135ms | start: 19:40:55.858 | end: 19:40:55.992 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 357
+Line       :       12-14 19:43:39.929 |   effect | ignored_for_higher_importance | duration:     1ms | start:              | end: 19:43:39.930 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (ru.oneme.app 10294) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)] | original: null
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 358
+Line       :       12-14 19:43:50.169 |   effect | ignored_for_higher_importance | duration:     1ms | start:              | end: 19:43:50.169 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (ru.oneme.app 10294) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)] | original: null
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 359
+Line       :       12-14 19:48:18.987 |   effect | cancelled_by_app_ops | duration:   170ms | start: 19:48:18.988 | end: 19:48:19.158 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 360
+Line       :       12-14 19:55:14.530 |   effect | cancelled_by_app_ops | duration:   137ms | start: 19:55:14.531 | end: 19:55:14.667 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 361
+Line       :       12-14 20:01:51.037 |   effect | cancelled_by_app_ops | duration:   161ms | start: 20:01:51.038 | end: 20:01:51.198 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 362
+Line       :       12-14 20:03:57.279 |   effect | cancelled_by_app_ops | duration:   142ms | start: 20:03:57.280 | end: 20:03:57.421 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 363
+Line       :       12-14 20:07:13.183 |   effect | cancelled_by_app_ops | duration:   138ms | start: 20:07:13.185 | end: 20:07:13.322 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 364
+Line       :       12-14 20:08:31.608 |   effect | cancelled_by_app_ops | duration:   162ms | start: 20:08:31.610 | end: 20:08:31.770 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 365
+Line       :       12-14 20:09:44.929 |   effect | cancelled_by_app_ops | duration:   141ms | start: 20:09:44.932 | end: 20:09:45.071 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 366
+Line       :       12-14 20:11:05.140 |   effect | cancelled_by_app_ops | duration:   160ms | start: 20:11:05.142 | end: 20:11:05.300 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 367
+Line       :       12-14 20:11:54.316 |   effect | cancelled_by_app_ops | duration:   140ms | start: 20:11:54.318 | end: 20:11:54.456 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 368
+Line       :       12-14 20:13:20.710 |   effect | cancelled_by_app_ops | duration:   156ms | start: 20:13:20.712 | end: 20:13:20.866 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 369
+Line       :       12-14 20:15:18.897 |   effect | cancelled_by_app_ops | duration:   161ms | start: 20:15:18.899 | end: 20:15:19.058 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 370
+Line       :       12-14 20:15:36.170 |   effect | cancelled_by_app_ops | duration:   158ms | start: 20:15:36.172 | end: 20:15:36.328 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 371
+Line       :       12-14 20:16:15.751 |   effect |    cancelled_by_user | duration:   155ms | start: 20:16:15.752 | end: 20:16:15.906 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 372
+Line       :       12-14 20:17:27.687 |   effect | cancelled_by_app_ops | duration:   159ms | start: 20:17:27.688 | end: 20:17:27.846 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 373
+Line       :       12-14 20:19:10.844 |   effect | cancelled_by_app_ops | duration:   169ms | start: 20:19:10.848 | end: 20:19:11.013 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 374
+Line       :       12-14 20:21:47.393 |   effect | cancelled_by_app_ops | duration:   161ms | start: 20:21:47.394 | end: 20:21:47.554 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 375
+Line       :       12-14 20:24:41.516 |   effect |    cancelled_by_user | duration:   161ms | start: 20:24:41.518 | end: 20:24:41.677 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 376
+Line       :       12-14 20:25:02.132 |   effect |    cancelled_by_user | duration:   157ms | start: 20:25:02.133 | end: 20:25:02.289 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 377
+Line       :       12-14 20:26:06.376 |   effect |    cancelled_by_user | duration:   159ms | start: 20:26:06.377 | end: 20:26:06.535 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 378
+Line       :       12-14 20:42:39.751 |   effect | cancelled_by_app_ops | duration:   158ms | start: 20:42:39.752 | end: 20:42:39.909 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 379
+Line       :       12-14 20:43:54.436 |   effect | cancelled_by_app_ops | duration:   139ms | start: 20:43:54.439 | end: 20:43:54.575 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 380
+Line       :       12-14 20:44:46.438 |   effect | cancelled_by_app_ops | duration:   161ms | start: 20:44:46.439 | end: 20:44:46.598 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 381
+Line       :       12-14 20:46:23.128 |   effect | cancelled_by_app_ops | duration:   160ms | start: 20:46:23.130 | end: 20:46:23.288 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 382
+Line       :       12-14 20:49:05.553 |   effect | cancelled_by_app_ops | duration:   217ms | start: 20:49:05.557 | end: 20:49:05.770 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 383
+Line       :       12-14 20:49:28.745 |   effect | cancelled_by_app_ops | duration:   211ms | start: 20:49:28.748 | end: 20:49:28.956 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 384
+Line       :       12-14 20:52:25.085 |   effect | cancelled_by_app_ops | duration:   152ms | start: 20:52:25.089 | end: 20:52:25.237 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 385
+Line       :       12-14 20:56:37.802 |   effect | cancelled_by_app_ops | duration:   154ms | start: 20:56:37.806 | end: 20:56:37.956 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 386
+Line       :       12-14 20:57:57.895 |   effect | cancelled_by_app_ops | duration:   161ms | start: 20:57:57.897 | end: 20:57:58.056 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 387
+Line       :       12-14 20:58:48.136 |   effect | cancelled_by_app_ops | duration:   160ms | start: 20:58:48.138 | end: 20:58:48.296 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"ringVibrate2","VDisPlayId":0,"cycle":false} | played: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)} | original: Stereo{vibrator(id=0): ExtPrebakedSegment=437(MEDIUM, no fallback)}
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 388
+Line       :       12-14 21:01:02.545 |   effect |    cancelled_by_user | duration:   135ms | start: 21:01:02.545 | end: 21:01:02.681 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 389
+Line       :       12-14 21:01:31.055 |   effect | cancelled_by_app_ops | duration:   141ms | start: 21:01:31.058 | end: 21:01:31.196 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 390
+Line       :       12-14 21:03:27.920 |   effect | cancelled_by_app_ops | duration:   138ms | start: 21:03:27.921 | end: 21:03:28.057 | scale:      NONE (1.00) | adaptiveScale=1.00 | flags:    0 | usage: NOTIFICATION | audioUsage=USAGE_NOTIFICATION | android (uid=1000, deviceId=0) | reason: [ExternalVHL]{"reason":"Notification (org.telegram.messenger.web 10426) ","VDisPlayId":0} | played: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=1,00, startTime=-1)] | original: [Step=0ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1),Step=250ms(amplitude=0,00, startTime=-1),Step=350ms(amplitude=-1,00, startTime=-1)]
+Filename   : InputStream
+Path       : InputStream
+Pattern    : intensity|notification|ringer|settings
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+=== NOTIFICATION SHELL API ===
+usage: cmd notification SUBCMD [args]
+
+SUBCMDs:
+  allow_listener COMPONENT [user_id (current user if not specified)]
+  disallow_listener COMPONENT [user_id (current user if not specified)]
+  allow_assistant COMPONENT [user_id (current user if not specified)]
+  remove_assistant COMPONENT [user_id (current user if not specified)]
+  set_dnd [on|none (same as on)|priority|alarms|all|off (same as all)]
+  allow_dnd PACKAGE [user_id (current user if not specified)]
+  disallow_dnd PACKAGE [user_id (current user if not specified)]
+  reset_assistant_user_set [user_id (current user if not specified)]
+  get_approved_assistant [user_id (current user if not specified)]
+  post [--help | flags] TAG TEXT
+  set_bubbles PACKAGE PREFERENCE (0=none 1=all 2=selected) [user_id (current user if not specified)]
+  set_bubbles_channel PACKAGE CHANNEL_ID ALLOW [user_id (current user if not specified)]
+  list
+  get <notification-key>
+  snooze --for <msec> <notification-key>
+  unsnooze <notification-key>
+  set_exempt_th_force_grouping [true|false]
+  redact_otp_from_untrusted_listeners [true|false]
+
+
+=== STATUS BAR API ===
+Status bar commands:
+  help
+    Print this help text.
+
+  expand-notifications
+    Open the notifications panel.
+
+  expand-settings
+    Open the notifications panel and expand quick settings if present.
+
+  collapse
+    Collapse the notifications and settings panel.
+
+  add-tile COMPONENT
+    Add a TileService of the specified component
+
+  remove-tile COMPONENT
+    Remove a TileService of the specified component
+
+  set-tiles LIST-OF-TILES
+    Sets the list of tiles as the current Quick Settings tiles
+
+  click-tile COMPONENT
+    Click on a TileService of the specified component
+
+  check-support
+    Check if this device supports QS + APIs
+
+  get-status-icons
+    Print the list of status bar icons and the order they appear in
+
+  disable-for-setup DISABLE
+    If true, disable status bar components unsuitable for device setup
+
+  send-disable-flag FLAG...
+    Send zero or more disable flags (parsed individually) to StatusBarManager
+    Valid options:
+        <blank>             - equivalent to "none"
+        none                - re-enables all components
+        search              - disable search
+        home                - disable naviagation home
+        recents             - disable recents/overview
+        notification-peek   - disable notification peeking
+        statusbar-expansion - disable status bar expansion
+        system-icons        - disable system icons appearing in status bar
+        clock               - disable clock appearing in status bar
+        notification-icons  - disable notification icons from status bar
+        quick-settings      - disable Quick Settings
+
+  tracing (start | stop)
+    Start or stop SystemUI tracing
+
+  NOTE: any command not listed here will be passed through to IStatusBar
+
+  Commands implemented in SystemUI:
+  Usage: adb shell cmd statusbar <command>
+    known commands:
+     status-bar-insets
+     screen-decor
+     tile-service-add
+     udfps-haptic
+     udfps
+     device-postured
+     composition-tracing
+     blueprint
+     clear-log-buffers
+     low-light
+     low-light-behavior
+     media-mute-await
+     media-ttt-chip-sender
+     media-ttt-chip-receiver
+     set-large-tiles
+     restore-large-tiles
+     shade_display_override
+     charging-ripple
+     restore_onboarding
+     wmshell-passthrough
+     auth-ripple
+     prefs
+
+=== NOTIFICATION LISTENERS ===
+
+IgnoreCase : True
+LineNumber : 1575
+Line       :       mDisableNotificationEffects=false
+Filename   : InputStream
+Path       : InputStream
+Pattern    : listenerHints|mListenerHints|mEffectsSuppressors|disableEffects|mDisableNotificationEffects
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+IgnoreCase : True
+LineNumber : 5484
+Line       :     mListenerHints: 0
+Filename   : InputStream
+Path       : InputStream
+Pattern    : listenerHints|mListenerHints|mEffectsSuppressors|disableEffects|mDisableNotificationEffects
+Context    : Microsoft.PowerShell.Commands.MatchInfoContext
+Matches    : {0}
+
+
+=== SYSTEM UI ===
+
+=== END ===
+

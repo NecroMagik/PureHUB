@@ -17,5 +17,6 @@ class PureHubApp : Application() {
             HiddenApiBypass.addHiddenApiExemptions("")
         }
         PrivilegeManager.start()
+        com.necromagik.purehub.service.NotificationMuteController.start(this)
     }
 }

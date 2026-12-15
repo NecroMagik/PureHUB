@@ -102,6 +102,7 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         viewModel.checkShizukuStatus()
+        NotificationMuteController.refresh()
         viewModel.syncServiceStateWithReality(this)
         viewModel.logProcessSnapshot("MainActivity onResume")
     }
@@ -229,19 +230,8 @@ fun MainScreenContent(
         }
     }
 
-    var isMutedState by remember { mutableStateOf(NotificationMuteController.isMuted) }
-
-    DisposableEffect(Unit) {
-        val muteListener: (Boolean) -> Unit = { muted ->
-            isMutedState = muted
-        }
-        NotificationMuteController.onMuteChangedListener = muteListener
-        onDispose {
-            if (NotificationMuteController.onMuteChangedListener === muteListener) {
-                NotificationMuteController.onMuteChangedListener = null
-            }
-        }
-    }
+    val muteState by NotificationMuteController.state.collectAsState()
+    val isMutedState = muteState.pending
 
     // Состояние автообновлятора
     val updateState by UpdateManager.updateState.collectAsState()
@@ -969,13 +959,7 @@ fun MainScreenContent(
                                 color = MaterialTheme.colorScheme.onSurface
                             )
                             Text(
-                                text = if (!isShizukuReady) {
-                                    "Требуется запущенный Shizuku"
-                                } else if (isMutedState) {
-                                    "Всплывающие окна и звуки отключены"
-                                } else {
-                                    "Обычный прием уведомлений"
-                                },
+                                text = if (muteState.busy) "Выполняется…" else muteState.message,
                                 style = MaterialTheme.typography.bodyMedium,
                                 fontSize = 12.sp,
                                 color = if (isShizukuReady) Color.Gray else errorColor
@@ -984,19 +968,17 @@ fun MainScreenContent(
                     }
 
                     PureSwitch(
-                        checked = isMutedState && isShizukuReady,
-                        enabled = isShizukuReady,
+                        checked = isMutedState,
+                        enabled = isShizukuReady && muteState.canToggle && !muteState.busy,
                         iconType = SwitchIconType.NOTIFICATIONS,
                         trackColorOverride = if (!isShizukuReady) errorColor.copy(alpha = 0.35f) else null,
                         onCheckedChange = {
-                            val next = !isMutedState
-                            NotificationMuteController.setNotificationsMuted(next)
-                            isMutedState = next
+                            NotificationMuteController.toggle()
                         },
                         onDisabledClick = {
                             coroutineScope.launch {
                                 snackbarHostState.currentSnackbarData?.dismiss()
-                                snackbarHostState.showSnackbar("Шизуку выключен или нет прав доступа")
+                                snackbarHostState.showSnackbar(muteState.message)
                             }
                         }
                     )
@@ -1062,6 +1044,11 @@ fun MainScreenContent(
                                 }
                             }
                         }
+                        Text(
+                            text = "В разработке",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = dynamicAccent
+                        )
                         Spacer(modifier = Modifier.height(2.dp))
                         Text(
                             text = when {

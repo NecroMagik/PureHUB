@@ -1,0 +1,4 @@
+{"Target":"1","Original":"0","UserId":"0","Namespace":"system","Key":"block_notification_sound_vibration"}
+{"Target":"0","Original":"1","UserId":"0","Namespace":"secure","Key":"vivo_notification_headsup"}
+{"Target":"0","Original":"1","UserId":"0","Namespace":"global","Key":"heads_up_notifications_enabled"}
+{"Target":"0","Original":"245","UserId":"0","Namespace":"secure","Key":"notification_vibration_intensity_stepless"}
